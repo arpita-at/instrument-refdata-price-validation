@@ -1,0 +1,10 @@
+isin,ticker,name,issuer,asset_class,currency,coupon,maturity_date,day_count,price_source,exchange
+INE002A01018,GOOD_EQ,Clean equity row (control),Test Issuer,EQUITY,INR,,,,NSE,NSE
+INE002A01019,BAD_CHECKDIGIT,ISIN with wrong check digit,Test Issuer,EQUITY,INR,,,,NSE,NSE
+INE002A01018,DUP_ISIN,Same ISIN as GOOD_EQ,Test Issuer,EQUITY,INR,,,,NSE,NSE
+INE467B01029,,Missing ticker,Test Issuer,EQUITY,INR,,,,NSE,NSE
+IN0020220037,MATURED,Bond already matured,Government of India,GSEC,INR,7.38,2020-06-20,30/360,NSE,NSE
+IN0020220011,HIGH_COUPON,Coupon of 25 percent,Government of India,GSEC,INR,25,2029-04-18,30/360,NSE,NSE
+IN0020130053,BAD_CCY,Unknown currency code,Government of India,GSEC,XYZ,9.20,2030-09-30,30/360,NSE,NSE
+IN0020220060,BAD_DAYCOUNT,Day count not allowed,Government of India,GSEC,INR,7.26,2032-08-22,ACT/999,NSE,NSE
+IN0020220029,NO_MATURITY,Bond without maturity date,Government of India,GSEC,INR,7.54,,30/360,NSE,NSE
